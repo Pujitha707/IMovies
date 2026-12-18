@@ -1,0 +1,348 @@
+/* ===== GLOBAL STYLES ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* ===== PREMIUM MOVIES PAGE ===== */
+
+.movies-page {
+  min-height: 100vh;
+  background: #080b14;
+  color: #ffffff;
+}
+
+/* NAVBAR */
+
+.movies-page .top-navbar {
+  background: #101522;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #252b3a;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.movies-page .top-navbar h2 {
+  color: #ff716f;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.movies-page .nav-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.movies-page .nav-buttons button {
+  background: transparent;
+  color: white;
+  border: 1px solid #343b4d;
+  padding: 11px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movies-page .nav-buttons button:hover {
+  background: #ff716f;
+  border-color: #ff716f;
+}
+
+/* HERO SECTION */
+
+.movies-hero {
+  padding: 75px 7% 55px;
+  background:
+    radial-gradient(circle at 80% 20%, #382044 0%, transparent 35%),
+    linear-gradient(120deg, #101522, #171326);
+}
+
+.movies-tag {
+  color: #ff7778;
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.movies-hero h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  margin: 20px 0;
+  font-weight: 800;
+}
+
+.movies-hero h1 span {
+  color: #ff716f;
+}
+
+.movies-hero > p:last-child {
+  color: #b8bdca;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* MOVIE DISCOVERY */
+
+.movie-discovery {
+  padding: 35px 5%;
+}
+
+.movie-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.movie-toolbar input {
+  width: min(420px, 100%);
+  padding: 15px 20px;
+  background: #151c2b;
+  border: 1px solid #343b4d;
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.movie-toolbar input:focus {
+  border-color: #ff716f;
+}
+
+.movie-toolbar input::placeholder {
+  color: #9ca5b8;
+}
+
+/* CATEGORY BUTTONS */
+
+.category-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.category-buttons button {
+  padding: 11px 22px;
+  border-radius: 25px;
+  border: 1px solid #343b4d;
+  background: #151c2b;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-buttons button.active-category,
+.category-buttons button:hover {
+  background: #ff716f;
+  border-color: #ff716f;
+}
+
+/* MOVIE HEADING */
+
+.movie-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  gap: 15px;
+}
+
+.movie-heading p {
+  color: #ff7778;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.movie-heading h2 {
+  font-size: 30px;
+  margin-top: 8px;
+}
+
+.movie-heading > span {
+  color: #b8bdca;
+}
+
+/* MOVIE CARDS */
+
+.movies-page .movie-list {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(190px, 1fr)
+  );
+  gap: 28px;
+}
+
+.movies-page .movie-card {
+  background: #151c2b;
+  border: 1px solid #252e40;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.movies-page .movie-card:hover {
+  transform: translateY(-9px);
+  border-color: #ff716f;
+  box-shadow: 0 15px 35px #0008;
+}
+
+/* MOVIE POSTERS */
+
+.movies-page .movie-poster {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+}
+
+.movies-page .movie-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.movies-page .movie-card:hover .movie-poster img {
+  transform: scale(1.06);
+}
+
+/* RATING */
+
+.movie-rating {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #080b14dd;
+  padding: 8px 12px;
+  border-radius: 7px;
+  color: #ffd66b;
+  font-weight: bold;
+}
+
+/* MOVIE DETAILS */
+
+.movies-page .movie-info {
+  padding: 18px;
+}
+
+.movies-page .movie-info h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.movies-page .movie-info p {
+  color: #aeb5c5;
+  margin-bottom: 18px;
+}
+
+/* BOOK TICKETS BUTTON */
+
+.movies-page .book-button {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(
+    90deg,
+    #ff716f,
+    #f04d85
+  );
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movies-page .book-button:hover {
+  filter: brightness(1.15);
+  transform: scale(1.02);
+}
+
+/* NO MOVIES */
+
+.no-movies {
+  text-align: center;
+  color: #ffaaaa;
+  padding: 40px;
+}
+
+/* FOOTER */
+
+.movies-footer {
+  text-align: center;
+  padding: 40px 15px;
+  background: #101522;
+  border-top: 1px solid #252b3a;
+  color: #aeb5c5;
+}
+
+.movies-footer h2 {
+  color: #ff716f;
+  margin-bottom: 12px;
+}
+
+.movies-footer p {
+  margin: 8px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .movies-page .top-navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .movies-page .nav-buttons {
+    justify-content: center;
+  }
+
+  .movies-hero {
+    padding: 50px 6%;
+  }
+
+  .movie-discovery {
+    padding: 25px 4%;
+  }
+
+  .movies-page .movie-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .movies-page .movie-poster {
+    height: 220px;
+  }
+
+  .movies-page .movie-info {
+    padding: 12px;
+  }
+
+  .movies-page .movie-info h3 {
+    font-size: 16px;
+  }
+
+  .movie-heading h2 {
+    font-size: 23px;
+  }
+}

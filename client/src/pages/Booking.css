@@ -1,0 +1,254 @@
+.booking-page {
+  min-height: 100vh;
+  background: #090914;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding-bottom: 50px;
+}
+
+.booking-header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #171321;
+  border-bottom: 1px solid #44334e;
+}
+
+.booking-header h2 {
+  color: #e8bd69;
+  letter-spacing: 2px;
+}
+
+.booking-header button {
+  background: transparent;
+  color: #e8bd69;
+  border: 1px solid #e8bd69;
+  padding: 11px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.booking-main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.booking-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.booking-title span {
+  color: #e8bd69;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.booking-title h1 {
+  font-size: 40px;
+  margin: 12px 0;
+}
+
+.booking-title p {
+  color: #bcb3c9;
+}
+
+.booking-horizontal {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.booking-panel {
+  background: #191624;
+  border: 1px solid #44334e;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.booking-panel h2 {
+  color: #e8bd69;
+  font-size: 19px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.cinema-options,
+.time-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cinema-options button,
+.time-options button {
+  background: #272235;
+  color: white;
+  border: 1px solid #51445d;
+  padding: 13px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cinema-options button.active,
+.time-options button.active {
+  background: linear-gradient(100deg, #c99a43, #f1d18b);
+  color: #21152a;
+  border-color: #e8bd69;
+  font-weight: bold;
+}
+
+.booking-panel input {
+  width: 100%;
+  padding: 15px;
+  background: #272235;
+  color: white;
+  border: 1px solid #665477;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.seat-panel {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.screen {
+  max-width: 450px;
+  margin: 10px auto 30px;
+  padding: 12px;
+  color: #21152a;
+  background: linear-gradient(90deg, #c99a43, #f1d18b);
+  border-radius: 50% 50% 8px 8px;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 13px 0;
+}
+
+.seat-row strong {
+  color: #e8bd69;
+  width: 18px;
+}
+
+.seat-row button {
+  width: 38px;
+  height: 35px;
+  border: none;
+  border-radius: 7px 7px 3px 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.seat-row button.available {
+  background: #26764c;
+  color: white;
+}
+
+.seat-row button.selected {
+  background: #e8bd69;
+  color: #21152a;
+}
+
+.seat-row button.booked {
+  background: #a13f4a;
+  color: white;
+  cursor: not-allowed;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+  color: #c9c1d1;
+  font-size: 13px;
+}
+
+.booking-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-top: 25px;
+  padding: 25px;
+  background: #191624;
+  border: 1px solid #44334e;
+  border-radius: 15px;
+}
+
+.booking-bottom h3 {
+  color: #e8bd69;
+}
+
+.booking-bottom p {
+  color: #c9c1d1;
+  font-size: 14px;
+}
+
+.booking-total {
+  text-align: right;
+}
+
+.booking-total span {
+  color: #bcb3c9;
+}
+
+.booking-total h2 {
+  color: #e8bd69;
+  font-size: 30px;
+}
+
+.booking-total button {
+  background: linear-gradient(100deg, #c99a43, #f1d18b);
+  color: #21152a;
+  border: none;
+  padding: 15px 23px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .booking-horizontal {
+    grid-template-columns: 1fr;
+  }
+
+  .seat-panel {
+    grid-column: auto;
+    overflow-x: auto;
+  }
+
+  .seat-row {
+    gap: 7px;
+  }
+
+  .seat-row button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .booking-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booking-total {
+    text-align: left;
+  }
+
+  .booking-title h1 {
+    font-size: 30px;
+  }
+}

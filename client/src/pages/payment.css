@@ -1,0 +1,149 @@
+.payment-page {
+  min-height: 100vh;
+  background: #090914;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 45px 20px;
+}
+
+.payment-container {
+  max-width: 850px;
+  margin: auto;
+  background: #191624;
+  border: 1px solid #51405c;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+}
+
+.payment-container > h1 {
+  text-align: center;
+  color: #e8bd69;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.payment-container > p {
+  text-align: center;
+  color: #bcb3c9;
+  margin-bottom: 35px;
+}
+
+.payment-summary {
+  background: #272235;
+  border: 1px solid #51405c;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.payment-summary h2 {
+  color: #e8bd69;
+}
+
+.payment-summary p {
+  color: #d0c8d8;
+  margin: 13px 0;
+}
+
+.payment-summary h2:last-child {
+  border-top: 1px solid #51405c;
+  padding-top: 18px;
+  font-size: 27px;
+}
+
+.payment-container form > h2 {
+  color: #e8bd69;
+  margin-bottom: 20px;
+}
+
+.payment-methods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.payment-methods button {
+  padding: 16px 10px;
+  background: #272235;
+  color: white;
+  border: 1px solid #665477;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.payment-methods button.active {
+  background: linear-gradient(100deg, #c99a43, #f1d18b);
+  color: #21152a;
+  border-color: #e8bd69;
+  font-weight: bold;
+}
+
+.payment-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.payment-inputs label {
+  color: #e8bd69;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.payment-inputs input,
+.payment-inputs select {
+  width: 100%;
+  padding: 15px;
+  background: #272235;
+  color: white;
+  border: 1px solid #665477;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.payment-inputs input:focus,
+.payment-inputs select:focus {
+  border-color: #e8bd69;
+}
+
+.payment-inputs select option {
+  background: #272235;
+  color: white;
+}
+
+.pay-button {
+  width: 100%;
+  padding: 17px;
+  background: linear-gradient(100deg, #c99a43, #f1d18b);
+  color: #21152a;
+  border: none;
+  border-radius: 9px;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.pay-button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+  .payment-container {
+    padding: 22px 16px;
+  }
+
+  .payment-container > h1 {
+    font-size: 29px;
+  }
+
+  .payment-methods {
+    grid-template-columns: 1fr;
+  }
+}
